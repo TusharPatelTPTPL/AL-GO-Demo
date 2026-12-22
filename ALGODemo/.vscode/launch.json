@@ -1,5 +1,21 @@
 {
     "version": "0.2.0",
     "configurations": [
+         {
+            "name": "Microsoft cloud sandbox",
+            "request": "launch",
+            "type": "al",
+            "environmentType": "Sandbox",
+            "environmentName": "Tushar_Sandbox",
+            "startupObjectId": 22,
+            "startupObjectType": "Page",
+            "breakOnError": "All",
+            "launchBrowser": true,
+            "enableLongRunningSqlStatements": true,
+            "enableSqlInformationDebugger": true,
+            "tenant": "15019f66-baf4-4534-8621-585eff71dbb5",
+            "schemaUpdateMode": "ForceSync",
+            // "breakOnRecordWrite": "ExcludeTemporary"
+        }
     ]
 }
